@@ -45,20 +45,20 @@ Ping sonuçları, paket kaybı ve gecikme değerleri incelendi. Traceroute ile a
 
 ## Ekran Görüntüleri
 
-### Wireshark Genel Görünüm
-![Wireshark Genel Görünüm](screenshots/01-wireshark-overview.png)
+### 1. DNS Analizi
+![DNS Analizi](screenshots/01-dns-analysis.png)
 
-### DNS Analizi
-![DNS Analizi](screenshots/02-dns-analysis.png)
+### 2. TCP ve HTTPS Analizi
+![TCP ve HTTPS Analizi](screenshots/02-tcp-https-analysis.png)
 
-### TCP ve HTTPS Analizi
-![TCP ve HTTPS Analizi](screenshots/03-tcp-https-analysis.png)
+### 3. ICMP ve Ping Analizi
+![ICMP ve Ping Analizi](screenshots/03-icmp-ping-analysis.png)
 
-### ICMP ve Ping Analizi
-![ICMP ve Ping Analizi](screenshots/04-icmp-ping-analysis.png)
+### 4. Traceroute Analizi
+![Traceroute Analizi](screenshots/04-traceroute-analysis.png)
 
-### Traceroute Analizi
-![Traceroute Analizi](screenshots/05-traceroute-analysis.png)
+### 5. TCP Three-Way Handshake
+![TCP Three-Way Handshake](screenshots/05-tcp-handshake.png)
 
 ## Teknik Rapor
 
